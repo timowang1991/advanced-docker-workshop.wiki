@@ -1,13 +1,13 @@
 # Prerequisite
 
-```
+```shell
 $ cd lab1/
 $ docker compose up
 ```
 
 # Docker Network Commands
 
-```
+```shell
 $ docker network ls
 
 NETWORK ID     NAME                DRIVER    SCOPE
