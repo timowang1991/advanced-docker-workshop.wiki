@@ -78,3 +78,22 @@ $ docker network inspect lab1_default
 ]
 ```
 
+* enter `todo-web` container
+```
+$ docker exec -it todo-web sh
+
+$ apk add curl
+
+$ curl http://todo-server:3001/1
+
+$ nslookup todo-server
+
+Server:         127.0.0.11
+Address:        127.0.0.11:53
+
+Non-authoritative answer:
+
+Non-authoritative answer:
+Name:   todo-server
+Address: 172.20.0.2
+```
