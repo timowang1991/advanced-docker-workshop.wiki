@@ -97,3 +97,29 @@ Non-authoritative answer:
 Name:   todo-server
 Address: 172.20.0.2
 ```
+
+## Linux only
+```
+$ ip addr show
+
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host
+       valid_lft forever preferred_lft forever
+
+4: docker0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default
+    link/ether 02:42:8e:db:4b:0e brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::42:8eff:fedb:4b0e/64 scope link
+       valid_lft forever preferred_lft forever
+
+21: br-dc0d3ec09d90: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default
+    link/ether 02:42:71:c4:b3:0d brd ff:ff:ff:ff:ff:ff
+    inet 172.20.0.1/16 brd 172.20.255.255 scope global br-dc0d3ec09d90
+       valid_lft forever preferred_lft forever
+    inet6 fe80::42:71ff:fec4:b30d/64 scope link
+       valid_lft forever preferred_lft forever
+```
