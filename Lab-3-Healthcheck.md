@@ -50,3 +50,16 @@ NAME                COMMAND                  SERVICE             STATUS         
 app1                "sh -c 'apk add pyth…"   app1                running (healthy)   0.0.0.0:8000->8000/tcp
 app2                "sh -c 'apk add curl…"   app2                exited (0)
 ```
+
+* health check continues (see logs)
+```bash
+app1  | 127.0.0.1 - - [05/Dec/2022 10:43:43] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:43:48] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:43:53] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:43:58] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:44:03] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:44:08] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:44:13] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:44:19] "GET / HTTP/1.1" 200 -
+app1  | 127.0.0.1 - - [05/Dec/2022 10:44:24] "GET / HTTP/1.1" 200 -
+```
