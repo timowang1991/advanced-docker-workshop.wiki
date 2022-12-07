@@ -77,6 +77,18 @@ moin2ke0j2h0   lab4_todo-web      replicated   1/1        timowang1991/todo-web:
 
 * open browser at http://localhost:3000
 
+* check out `overlay` network
+```
+docker network ls
+NETWORK ID     NAME                            DRIVER    SCOPE
+d11a7348de44   bridge                          bridge    local
+5a64b4049fec   docker_gwbridge                 bridge    local
+5d4830581942   host                            host      local
+q9gx6lq7rsre   ingress                         overlay   swarm
+iqbfdv6z0la1   lab4_default                    overlay   swarm
+4a16c631ff4f   none                            null      local
+```
+
 * shutdown stack
 ```
 docker stack rm lab4
